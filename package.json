@@ -1,0 +1,31 @@
+{
+  "name": "nestjs-microservice-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -b",
+    "dev:gateway": "ts-node-dev --respawn apps/gateway/src/main.ts",
+    "dev:users": "ts-node-dev --respawn apps/users/src/main.ts",
+    "dev:all": "npm-run-all -p dev:users dev:gateway",
+    "start:gateway": "node dist/apps/gateway/src/main.js",
+    "start:users": "node dist/apps/users/src/main.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/microservices": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "npm-run-all": "^4.1.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
